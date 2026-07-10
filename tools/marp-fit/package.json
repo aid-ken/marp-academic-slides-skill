@@ -1,0 +1,16 @@
+{
+  "name": "marp-fit",
+  "version": "1.0.0",
+  "description": "Detect and fix overflow in Marp slides using real browser rendering",
+  "type": "module",
+  "scripts": {
+    "check": "node fit-check.mjs"
+  },
+  "dependencies": {
+    "@marp-team/marp-core": "^3",
+    "puppeteer-core": "^22"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
